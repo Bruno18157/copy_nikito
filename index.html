@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pedra papel e tesoura 2.0</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="introducao">
+        <h1>Pedra, papel e tesoura 2.0</h1>
+        <div class="placar">
+            <h2 class="score">Pontos:</h2>
+            <p class="pontuacao">0</p>
+        </div>
+    </header>
+    <h1>Escolha sua carta:</h1>
+        <main class="jogo">
+            <div class="cards">
+                <div class="container container-pedra" onclick="jogar(pedra)">
+                    <button value="pedra" class="pedra opcao"><img src="./images/backcard.png" alt=""></button>
+                </div>
+
+                <div class="container container-papel" onclick="jogar(papel)">
+                    <h2>Papel</h2>
+                    <button value="papel" class="papel opcao"><img src="./images/icon-paper.svg" alt=""></button>
+                </div>
+
+                <div class="container container-tesoura" onclick="jogar(tesoura)">
+                    <h2>Tesoura</h2>
+                    <button value="tesoura" class="tesoura opcao"><img src="./images/icon-scissors.svg" alt=""></button>
+                </div>
+            </div>
+        </main>
+
+        <div id="regra" class="regras">
+            <div class="regras-titulo">
+
+                <button onclick="fecharegras()"><img src="./images/icon-close.svg" alt=""></button>
+            </div>
+            <img src="./images/regras.jpg" alt="">
+        </div>
+
+        <div class="gameplay">
+            <div class="player display">
+                <h2 class="persona">Você Escolheu</h2>
+                <p class="test"></p>
+            </div>
+            <div class="fim">
+                <p class="result"></p>
+                <button class="playAgain" onclick="reset()">Jogar Novamente</button>
+            </div>
+            <div class="house display">
+                <h2 class="persona">O Computador Escolheu</h2>
+                <p class="test1"></p>
+            </div>
+        </div>
+        <button class="regras-button" onclick="mostraregras()">Regras</button>
+        <script src="script.js"></script>
+</body>
+
+</html>
